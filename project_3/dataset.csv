@@ -1,0 +1,171 @@
+Job_Role,Skills
+Data Scientist,Python, Machine Learning, SQL, Statistics, Pandas, NumPy, Data Visualization
+Senior Data Scientist,Python, Machine Learning, SQL, Deep Learning, TensorFlow, Scikit-learn, Statistics, A/B Testing
+Junior Data Scientist,Python, SQL, Statistics, Pandas, NumPy, Data Visualization, Excel
+Machine Learning Engineer,Python, Machine Learning, Scikit-learn, TensorFlow, Docker, Git, CI/CD
+Senior Machine Learning Engineer,Python, Deep Learning, PyTorch, Kubernetes, MLOps, REST API, SQL
+NLP Engineer,Python, NLP, Deep Learning, PyTorch, Transformers, Hugging Face, NLTK, Spacy
+Computer Vision Engineer,Python, Computer Vision, Deep Learning, OpenCV, PyTorch, TensorFlow, CNNs
+AI Engineer,Python, TensorFlow, Deep Learning, NLP, Computer Vision, PyTorch, REST API
+Senior AI Engineer,Python, Deep Learning, PyTorch, MLOps, Cloud Deployment, Kubernetes, NLP
+Deep Learning Engineer,Python, PyTorch, TensorFlow, Deep Learning, CUDA, Neural Networks, Linux
+AI Researcher,Python, PyTorch, TensorFlow, Deep Learning, Mathematics, NLP, Computer Vision, Research
+ML Researcher,Python, PyTorch, Deep Learning, Statistical Modeling, Mathematics, Git, LaTeX
+Data Analyst,SQL, Excel, Python, Data Visualization, Tableau, Power BI, Statistics
+Senior Data Analyst,SQL, Python, Tableau, Power BI, Statistics, Data Modeling, ETL
+Junior Data Analyst,SQL, Excel, Data Visualization, Power BI, Basic Python, Statistics
+Business Analyst,SQL, Excel, Power BI, Tableau, Requirements Gathering, Agile, Data Analysis
+Senior Business Analyst,SQL, Tableau, Agile, Scrum, Stakeholder Management, Process Modeling, Data Analysis
+Product Analyst,SQL, Python, A/B Testing, Product Metrics, Tableau, Amplitude, Statistics
+Marketing Data Analyst,SQL, Python, Google Analytics, Tableau, Data Visualization, Statistics, Excel
+Data Engineer,Python, SQL, Spark, Airflow, Kafka, AWS, ETL, Data Pipelines
+Senior Data Engineer,Python, Scala, Spark, Kafka, AWS, Terraform, Data Modeling, Snowflake
+Big Data Engineer,Python, Java, Hadoop, Spark, Kafka, Hive, AWS, Big Data
+Senior Big Data Engineer,Scala, Spark, Kafka, Hadoop, AWS, Terraform, Data Lakes, Databricks
+Spark Engineer,Python, Scala, Spark, SQL, Hadoop, AWS, PySpark, Data Processing
+ETL Developer,SQL, Python, SSIS, ETL, Data Warehousing, PostgreSQL, Airflow
+Data Warehouse Architect,SQL, Snowflake, AWS, Data Modeling, ETL, Redshift, BI Tools
+Azure Data Engineer,Python, SQL, Azure, Databricks, Data Factory, Spark, Synapse
+AWS Data Engineer,Python, SQL, AWS, Glue, Redshift, S3, Airflow, Kafka
+MLOps Engineer,Python, Docker, Kubernetes, CI/CD, MLflow, AWS, Terraform, Git
+Senior MLOps Engineer,Python, Kubernetes, Docker, Terraform, AWS, CI/CD, Monitoring, MLflow
+Backend Developer,Java, Spring Boot, SQL, REST API, Git, Docker, Microservices
+Senior Backend Developer,Java, Spring Boot, SQL, Kafka, Microservices, AWS, System Design
+Python Backend Developer,Python, Django, PostgreSQL, REST API, Docker, Git, Celery
+Node.js Backend Developer,JavaScript, Node.js, Express, MongoDB, REST API, Docker, Redis
+Java Backend Developer,Java, Spring Boot, Hibernate, PostgreSQL, REST API, Maven, Git
+C# Backend Developer,C#, .NET, SQL Server, REST API, Docker, Git, Entity Framework
+Go Backend Developer,Go, PostgreSQL, Docker, Kubernetes, REST API, Microservices, Redis
+Frontend Developer,JavaScript, HTML, CSS, React, Git, REST API, Responsive Design
+Senior Frontend Developer,JavaScript, React, TypeScript, HTML, CSS, Redux, Webpack
+React Developer,JavaScript, React, Redux, HTML, CSS, Git, REST API, TypeScript
+Angular Developer,JavaScript, Angular, TypeScript, HTML, CSS, RxJS, Git, REST API
+Vue.js Developer,JavaScript, Vue.js, HTML, CSS, Vuex, Git, REST API
+Junior Frontend Developer,HTML, CSS, JavaScript, React, Git, Basic UI/UX, Responsive Design
+Full Stack Developer,JavaScript, React, Node.js, MongoDB, HTML, CSS, REST API, Git
+Senior Full Stack Developer,JavaScript, TypeScript, React, Node.js, PostgreSQL, AWS, Docker
+Python Full Stack Developer,Python, Django, React, PostgreSQL, JavaScript, HTML, CSS, REST API
+Java Full Stack Developer,Java, Spring Boot, React, SQL, JavaScript, HTML, CSS, REST API
+.NET Full Stack Developer,C#, .NET, Angular, SQL Server, HTML, CSS, REST API, Git
+Software Engineer,Python, Java, SQL, Git, REST API, Docker, Agile, Data Structures
+Senior Software Engineer,Java, Python, AWS, Microservices, System Design, Docker, Kubernetes
+Junior Software Engineer,Python, Java, Git, SQL, REST API, Agile, Basic Algorithms
+Systems Engineer,Linux, Python, Bash, Networking, Docker, AWS, Troubleshooting
+API Developer,REST API, GraphQL, Python, Node.js, PostgreSQL, Redis, API Gateway
+Microservices Architect,Java, Spring Boot, Docker, Kubernetes, Kafka, REST API, AWS
+DevOps Engineer,AWS, Docker, Kubernetes, Linux, CI/CD, Terraform, Ansible
+Senior DevOps Engineer,AWS, Docker, Kubernetes, Terraform, CI/CD, Linux, Python, Monitoring
+Junior DevOps Engineer,Linux, Docker, Git, Bash, CI/CD, Basic AWS, Jenkins
+Cloud Engineer,AWS, Azure, Kubernetes, Docker, Linux, Terraform, Networking
+AWS Cloud Engineer,AWS, EC2, S3, Lambda, CloudFormation, Docker, Linux, VPC
+Azure Cloud Engineer,Azure, Azure AD, Virtual Machines, ARM Templates, Docker, PowerShell, Linux
+GCP Cloud Engineer,GCP, Compute Engine, GKE, BigQuery, Terraform, Docker, Linux
+Cloud Architect,AWS, Azure, GCP, Terraform, Networking, Security, Cloud Migration, System Design
+AWS Cloud Architect,AWS, Lambda, EC2, S3, VPC, IAM, CloudFormation, Well-Architected
+Azure Cloud Architect,Azure, Azure DevOps, Active Directory, ARM Templates, Networking, Security
+Site Reliability Engineer,Linux, Python, Kubernetes, Docker, Prometheus, Grafana, CI/CD, AWS
+Senior SRE,Linux, Go, Kubernetes, Terraform, Monitoring, AWS, System Design, Incident Response
+Platform Engineer,Kubernetes, Docker, Terraform, CI/CD, AWS, Python, Developer Experience
+Infrastructure Engineer,Linux, VMware, Networking, Storage, Ansible, Scripting, Cloud
+Cyber Security Analyst,SIEM, Firewalls, Intrusion Detection, Python, Linux, Network Security, OWASP
+Senior Security Analyst,SIEM, Penetration Testing, Threat Modeling, Cloud Security, Python, Incident Response
+Security Engineer,Python, Linux, AWS Security, Firewalls, IDS/IPS, Vulnerability Management
+Penetration Tester,Kali Linux, Burp Suite, Metasploit, Python, OWASP, Network Security, Web App Testing
+SOC Analyst,SIEM, Splunk, Threat Intelligence, Incident Response, Networking, Linux, Windows
+Cloud Security Engineer,AWS, Azure, IAM, Cloud Security Posture, Python, Terraform, K8s Security
+Network Engineer,Cisco, Routing, Switching, VPN, Firewalls, TCP/IP, VLAN, Networking
+Senior Network Engineer,Cisco, BGP, OSPF, MPLS, SD-WAN, Firewalls, Network Automation, Python
+Network Architect,Cisco, SD-WAN, Cloud Networking, Network Security, Load Balancing, TCP/IP
+Mobile App Developer,React Native, JavaScript, Redux, iOS, Android, REST API, Git
+Android Developer,Kotlin, Android SDK, Jetpack Compose, Git, REST API, Firebase, SQLite
+Senior Android Developer,Kotlin, Java, Android SDK, MVVM, Coroutines, Dagger, REST API, CI/CD
+iOS Developer,Swift, iOS SDK, SwiftUI, UIKit, Git, REST API, Core Data, Xcode
+Senior iOS Developer,Swift, Objective-C, iOS SDK, SwiftUI, Memory Management, CI/CD, REST API
+Flutter Developer,Dart, Flutter, Firebase, REST API, Git, iOS, Android, State Management
+React Native Developer,JavaScript, React Native, Redux, iOS, Android, REST API, Git, TypeScript
+QA Engineer,Manual Testing, SQL, Agile, Jira, Test Cases, Bug Tracking, UI Testing
+Senior QA Engineer,Automation Testing, Selenium, Java, Python, Test Planning, CI/CD, Agile
+Automation QA Engineer,Python, Selenium, PyTest, CI/CD, Git, REST API Testing, Unittest
+SDET,Java, Selenium, REST API, TestNG, Git, CI/CD, SQL, System Design
+Performance Engineer,JMeter, Load Testing, Performance Testing, Linux, Networking, AWS, Grafana
+Database Administrator,SQL, PostgreSQL, MySQL, Backup, Recovery, Performance Tuning, Linux
+Senior DBA,Oracle, PostgreSQL, SQL Server, High Availability, Performance Tuning, RAC, Data Guard
+MongoDB Administrator,MongoDB, Replica Sets, Sharding, Backup, Linux, Performance Tuning, NoSQL
+PostgreSQL DBA,PostgreSQL, Replication, Partitioning, PL/pgSQL, Backup, Linux, Performance Tuning
+Blockchain Developer,Solidity, Ethereum, Web3.js, Smart Contracts, Blockchain, React, Node.js
+Smart Contract Developer,Solidity, Ethereum, Hardhat, Smart Contracts, Web3, Security, Testing
+Web3 Developer,JavaScript, React, Ethers.js, Solidity, Smart Contracts, IPFS, Blockchain
+Game Developer,C++, Unity, C#, Game Physics, 3D Math, Blender, Git, Gameplay Programming
+Unity Developer,C#, Unity, 3D Math, Game Physics, UI/UX, Git, Scripting, AR/VR
+Unreal Engine Developer,C++, Unreal Engine, Blueprints, Game Physics, 3D Math, Lighting, Git
+Embedded Systems Engineer,C, C++, Microcontrollers, RTOS, Embedded C, Linux, Hardware Interfaces
+IoT Engineer,Python, C, MQTT, AWS IoT, Raspberry Pi, Arduino, Embedded Systems, Networking
+Senior IoT Engineer,Python, C, IoT Protocols, AWS IoT, Edge Computing, Security, MQTT, Docker
+Robotics Engineer,Python, C++, ROS, Computer Vision, Machine Learning, Embedded Systems, Linux
+ROS Developer,Python, C++, ROS, Linux, Gazebo, Simulation, SLAM, Robotics
+AR/VR Developer,C#, Unity, C++, ARCore, ARKit, 3D Modeling, Blender, Spatial Computing
+RPA Developer,UiPath, Blue Prism, Python, SQL, Automation, Excel, Process Mining
+Salesforce Developer,Apex, Salesforce, SOQL, JavaScript, Lightning, REST API, Salesforce CPQ
+SAP Developer,ABAP, SAP HANA, SAP Fiori, SQL, OData, Java, SAP BW
+Tableau Developer,Tableau, SQL, Data Visualization, Calculations, LOD Expressions, Data Prep
+Power BI Developer,Power BI, DAX, SQL, Data Modeling, Power Query, Azure, Data Visualization
+Snowflake Data Engineer,Snowflake, SQL, Python, Airflow, dbt, Cloud Data Warehousing, ETL
+Databricks Engineer,Python, Spark, Databricks, SQL, Delta Lake, MLflow, Cloud
+Kafka Engineer,Kafka, Python, Java, Scala, Distributed Systems, Zookeeper, Kafka Connect
+Elasticsearch Engineer,Elasticsearch, Logstash, Kibana, Linux, Data Parsing, Monitoring, SQL
+GraphQL Developer,JavaScript, React, Apollo, GraphQL, Node.js, TypeScript, REST API
+Redis Developer,Redis, Python, Caching, Data Structures, Messaging, Node.js, Redis Cluster
+Jenkins Engineer,Jenkins, Groovy, CI/CD, Docker, Pipeline, Git, Maven, Linux
+Terraform Engineer,Terraform, AWS, Azure, GCP, IaC, Git, Linux, Networking
+Kubernetes Administrator,Kubernetes, Docker, Linux, Helm, CI/CD, Networking, Security, AWS
+Linux System Administrator,Linux, Bash, Scripting, Networking, Nginx, SSH, DNS, Storage
+Azure DevOps Engineer,Azure, Azure DevOps, CI/CD, Terraform, Docker, Kubernetes, YAML
+AWS Security Architect,AWS, IAM, KMS, WAF, GuardDuty, Security, Networking, CloudFormation
+Ethical Hacker,Kali Linux, Python, Networking, Vulnerability Assessment, Metasploit, Nmap, OWASP
+Malware Analyst,Reverse Engineering, C, Assembly, Python, Malware Analysis, Sandboxes, Linux
+Identity Access Management Engineer,Active Directory, Azure AD, LDAP, SSO, MFA, Security, PowerShell
+Data Protection Officer,GDPR, CCPA, Legal Compliance, Data Privacy, Risk Management, Security
+IT Auditor,IT Audit, Risk Management, Compliance, COBIT, ISO 27001, Security, SQL
+Technical Writer,API Documentation, Markdown, Git, Jira, HTML, CSS, REST API
+Scrum Master,Agile, Scrum, Jira, Stakeholder Management, Facilitation, Coaching, Kanban
+Technical Project Manager,Agile, Scrum, Jira, Risk Management, Budgeting, SDLC, Stakeholder Management
+Data Product Manager,SQL, Data Analysis, Agile, Product Strategy, A/B Testing, Roadmapping
+Cloud Consultant,AWS, Azure, GCP, Cloud Migration, Architecture, IT Strategy, Terraform
+Solutions Architect,AWS, Azure, System Design, Microservices, REST API, SQL, NoSQL, Networking
+Machine Learning Consultant,Python, Scikit-learn, TensorFlow, Cloud ML, Stakeholder Management, SQL
+Data Governance Analyst,Data Quality, SQL, Data Catalogs, Metadata, Compliance, Data Modeling
+Master Data Management Analyst,SQL, Data Modeling, ETL, Data Quality, Master Data, Stakeholder Management
+Quantitative Analyst,Python, C++, Statistics, Machine Learning, Financial Modeling, SQL, Pandas
+Algorithmic Trader,Python, C++, Algorithmic Trading, Statistics, Financial Markets, SQL, API
+Data Science Manager,Python, Machine Learning, SQL, Team Management, Agile, Project Management
+Analytics Engineer,SQL, Python, dbt, Snowflake, Data Modeling, Airflow, Data Warehousing
+Software Development Manager,Agile, System Design, SDLC, Team Management, Java, Python, Architecture
+UX Researcher,User Research, Surveys, Data Analysis, A/B Testing, Figma, Psychology
+UI/UX Designer,Figma, Adobe XD, HTML, CSS, User Research, Prototyping, Wireframing
+Product Designer,Figma, UI/UX Design, Prototyping, User Research, HTML, CSS, Agile
+Frontend UX Engineer,React, TypeScript, HTML, CSS, Figma, UI/UX, JavaScript, Accessibility
+Ruby on Rails Developer,Ruby, Rails, PostgreSQL, REST API, HTML, CSS, Git, JavaScript
+Django Developer,Python, Django, PostgreSQL, REST API, Docker, Git, HTML, CSS
+Laravel Developer,PHP, Laravel, MySQL, REST API, Redis, Git, HTML, CSS
+Rust Developer,Rust, Systems Programming, WebAssembly, Cargo, Git, Linux, Concurrency
+Elixir Developer,Elixir, Phoenix, PostgreSQL, Erlang, REST API, Git, Real-time, Concurrency
+Scala Developer,Scala, Akka, Spark, Kafka, Functional Programming, Git, Linux
+C++ Developer,C++, OOP, STL, Git, Linux, Multithreading, CMake, Algorithms
+Firmware Engineer,C, C++, Microcontrollers, RTOS, Embedded Systems, Debugging, Hardware
+DSP Engineer,MATLAB, C, Python, Signal Processing, Algorithms, FPGA, Linux
+FPGA Engineer,VHDL, Verilog, FPGA, C, Hardware Description, Digital Logic, Timing Analysis
+Computer Vision Researcher,Python, PyTorch, Deep Learning, OpenCV, MATLAB, Research, Mathematics
+Reinforcement Learning Engineer,Python, PyTorch, OpenAI Gym, Deep Learning, Reinforcement Learning, C++
+Generative AI Engineer,Python, PyTorch, LLMs, Hugging Face, LangChain, Deep Learning, NLP
+LLM Engineer,Python, PyTorch, Transformers, Fine-tuning, RAG, LangChain, Vector Databases
+MLOps Data Scientist,Python, MLOps, Docker, Kubernetes, Machine Learning, MLflow, AWS
+Lead Data Scientist,Python, Machine Learning, Deep Learning, SQL, Leadership, Statistics, Project Management
+Principal Software Engineer,Java, Python, System Design, Architecture, Mentoring, Cloud, Scaling
+Staff Machine Learning Engineer,Python, PyTorch, System Design, MLOps, Distributed Systems, Leadership
+Lead DevOps Engineer,AWS, Kubernetes, Terraform, CI/CD, Leadership, Architecture, Security
+Director of Engineering,Leadership, Architecture, Agile, SDLC, Budgeting, Strategic Planning
+VP of Data,Data Strategy, Leadership, Data Governance, Machine Learning, Analytics, SQL
+Chief Technology Officer,Technology Strategy, Leadership, Architecture, Cloud, Innovation, Business
+Data Architect,SQL, Data Modeling, ETL, Cloud Data Warehousing, Snowflake, AWS, Governance
+Enterprise Architect,TOGAF, Cloud Architecture, System Integration, Security, Strategy, Networking
+Integration Engineer,REST API, SOAP, MuleSoft, Java, SQL, JSON, XML, Integration Patterns
